@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Default test(failed)">
+    <classes>
+      <class name="testcases.TestCase">
+        <methods>
+          <include name="setup"/>
+          <include name="tc_006_up"/>
+          <include name="tc_008_ltConf"/>
+          <include name="tc_009_signout"/>
+          <include name="tc_004_nominate"/>
+          <include name="tc_007_latest"/>
+          <include name="tc_002_home"/>
+          <include name="tc_010_wrong"/>
+          <include name="driverSetup"/>
+          <include name="tc_005_Faq"/>
+        </methods>
+      </class> <!-- testcases.TestCase -->
+    </classes>
+  </test> <!-- Default test(failed) -->
+</suite> <!-- Failed suite [Default suite] -->
