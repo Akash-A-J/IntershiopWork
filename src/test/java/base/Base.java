@@ -33,7 +33,7 @@ public class Base {
 		driver.get(prop.getProperty("url"));
 		
 	}
-//	@AfterTest
+	@AfterTest
 	public void driverclose() {
 	if (driver!=null){
 		driver.close();

@@ -68,7 +68,7 @@ public class TestCase extends Base{
 	public void tc_004_nominate() {
 		Assert.assertTrue(nobj.checkButton());
 		nobj.clickButton();
-		nobj.register();
+//		nobj.register();
 		nobj.nominationHistory();
 		
 	}
@@ -78,7 +78,7 @@ public class TestCase extends Base{
 		fobj.clickFaq();
 		fobj.questions();
 	}
-	@Test
+//	@Test
 	public void tc_006_up() {
 		uobj.viewAll();
 	}

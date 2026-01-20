@@ -6,15 +6,9 @@
       <class name="testcases.TestCase">
         <methods>
           <include name="setup"/>
-          <include name="tc_006_up"/>
-          <include name="tc_008_ltConf"/>
-          <include name="tc_009_signout"/>
-          <include name="tc_004_nominate"/>
-          <include name="tc_007_latest"/>
+          <include name="driverclose"/>
           <include name="tc_002_home"/>
-          <include name="tc_010_wrong"/>
           <include name="driverSetup"/>
-          <include name="tc_005_Faq"/>
         </methods>
       </class> <!-- testcases.TestCase -->
     </classes>
